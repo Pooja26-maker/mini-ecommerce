@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini E-Commerce</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Mini E-Commerce Store</h1>
+    <input 
+      type="text" 
+      id="searchInput" 
+      placeholder="Search products..." 
+      aria-label="Search products"
+    />
+    <div id="cartCount" aria-live="polite">Cart: 0</div>
+  </header>
+
+  <main>
+    <section id="productList" class="product-list"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
