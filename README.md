@@ -1,0 +1,1 @@
+Built an interactive product catalog with dynamic filtering and cart functionality using pure JavaScript. Implemented DOM manipulation, event handling, and LocalStorage for data persistence with accessibility considerations.
